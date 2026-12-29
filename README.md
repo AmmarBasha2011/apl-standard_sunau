@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة standard_sunau للغة APL
 
 مكتبة sunau للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `sunau`.
